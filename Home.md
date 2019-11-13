@@ -1,6 +1,6 @@
 # Quickstart
 
-Nach erfolgreicher Installation und dem Start von FPB.JS erhalten Sie einen leeren Startbildschirm:
+Nach dem Start von [FPB.JS](http://demo.fpbjs.net/) erhalten Sie einen leeren Startbildschirm:
 
 ***
 
